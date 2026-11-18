@@ -1,0 +1,8 @@
+{
+  "description": "Dark parallax landing page + /shop page (the Paramour layout). Ships the CRT-static hero clip.",
+  "components": ["header-footer", "hero-parallax", "marquee", "lookbook-carousel", "terminal", "about", "shop-grid"],
+  "assets": [
+    ["assets/crt-static/hero.mp4", "public/video/hero.mp4"],
+    ["assets/crt-static/hero-poster.jpg", "public/video/hero-poster.jpg"]
+  ]
+}

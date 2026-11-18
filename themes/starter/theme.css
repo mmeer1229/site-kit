@@ -1,0 +1,26 @@
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "@fontsource/ibm-plex-mono/600.css";
+
+/*
+ * Theme contract: components only use these tokens (bg-brand, text-ash-700, border-mist-300 ...).
+ * A new brand = copy this file, change the values. brand = the one saturated colour;
+ * mist-* = pastel tints of it (surfaces); ash-* = cool greys (secondary, ash-900 is the dark/terminal bg).
+ */
+@theme {
+  --font-sans: "Space Grotesk Variable", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --color-brand: #2563eb;
+  --color-brand-deep: #1e40af;
+  --color-mist-50: #f5f8ff;
+  --color-mist-100: #e8efff;
+  --color-mist-200: #d2e0ff;
+  --color-mist-300: #b0c8f5;
+  --color-ash-100: #eceef0;
+  --color-ash-300: #c8cdd3;
+  --color-ash-500: #8a929b;
+  --color-ash-700: #4a5058;
+  --color-ash-900: #1b1f25;
+}

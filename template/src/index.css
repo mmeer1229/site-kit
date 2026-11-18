@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "./theme.css";
+@import "./effects.css";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-mist-50);
+  color: var(--color-ash-900);
+  font-family: var(--font-sans);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

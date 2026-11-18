@@ -1,0 +1,13 @@
+{
+  "placeholder": { "description": "Empty X-box standing in for photos (light/dark).", "needs": [], "deps": {} },
+  "fx": { "description": "Reveal (fade-up + glitch), Scramble (text decode), ImageReveal (scanline unmask). Respect reduced-motion.", "needs": [], "deps": {} },
+  "header-footer": { "description": "Fixed dark header with decoding nav + light footer. Reads src/config/site.ts and ./logo.", "needs": ["fx"], "deps": {} },
+  "hero-parallax": { "description": "Full-screen 4-layer scroll parallax hero, glitch title, optional looping video background.", "needs": ["fx", "placeholder"], "deps": {} },
+  "marquee": { "description": "Brand-colour scrolling ticker band.", "needs": [], "deps": {} },
+  "lookbook-carousel": { "description": "Embla carousel of image slides with unmask reveal.", "needs": ["fx", "placeholder"], "deps": { "embla-carousel-react": "^8.6.0" } },
+  "terminal": { "description": "Fake boot-sequence terminal panel that types in on scroll.", "needs": [], "deps": {} },
+  "about": { "description": "Headline + paragraphs + three value cards with reveals.", "needs": ["fx"], "deps": {} },
+  "shop-grid": { "description": "Product grid with tags, sold-out state and Buy links (no checkout).", "needs": ["fx", "placeholder"], "deps": {} },
+  "interactive-waves": { "description": "Canvas wave-line hero background that reacts to the cursor. (from dripnation; uses @/lib/utils)", "needs": [], "deps": {} },
+  "image-stack": { "description": "Draggable stacked image deck. (from dripnation; uses @/lib/utils)", "needs": [], "deps": {} }
+}
