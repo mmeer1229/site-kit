@@ -1,6 +1,6 @@
 # Drip Nation pieces not yet extracted
 
-Source: `C:\Users\moham\repositories\dripnation`. Extracted so far: `interactive-waves`, `image-stack`.
+Source: the Drip Nation site repo. Extracted so far: `interactive-waves`, `image-stack`.
 
 | Piece | Why it isn't in the kit yet |
 |---|---|
